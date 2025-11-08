@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    box-sizing: border-box;
+    background-color: rgb(87, 87, 87);
+}
+.heading-bg{
+    background-color: rgb(115, 136, 143);
+}
+.heading-container{
+    margin: 0 auto;
+    padding: 5rem 0rem;
+    border: 1px solid white;
+    width: 90%;
+    max-width: 1250px;
+}
+.heading-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid green;
+}
+.heading-flex-content{
+    width: 90%;
+    max-width: 30rem;
+    height: 30rem;
+    border: 1px solid yellow;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.day-form{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid black;
+    padding: 2rem 2.5rem;
+    gap: 1rem 0rem;
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.day-form label , .day-form button{
+    font-size: 1.25rem;
+    font-family: inherit;
+}
+.opt-days{
+    padding: .5rem;
+    font-family: inherit;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.opt-days:focus{
+    border: none;
+}
+.day-form button{
+    padding: .5rem 1.5rem;
+    border-radius: .25rem;
+    margin-top: 1rem;
+    border: 1px solid black;
+
+    transition: .4s all;
+}
+.day-form button:hover{
+    transform: scale(.9);
+    cursor: pointer;
+}
+.output-form{
+    border: 1px solid red;
+    width: 90%;
+    margin-top: 2rem;
+    min-height: 5rem;
+    max-width: 30rem;
+    padding: .4rem;
+}

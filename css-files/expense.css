@@ -1,0 +1,288 @@
+*{
+    font-size: 16px;
+    font-family: var(--ff-smooch);
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+    /* variables custom */ 
+    --ff-shoulders : "Big Shoulders" ; 
+    --ff-smooch : "Smooch Sans" ; 
+    /** font size variables ****/ 
+    --fs-header: ; 
+    --fs-large : ; 
+    --fs-regular: ;  
+    --fs-small : ; 
+}
+body{
+    background-color: silver;
+}
+.expense-bg{
+    border: 1px solid white;
+}
+.expense-container{
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 5rem 0rem;
+}
+.expense-flex{
+    min-height: 20rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+.expense-card{
+    height: 50rem;
+    width: 500px;
+    max-width: 90%;
+
+    background: linear-gradient( to top , rgb(0, 0, 0) , rgb(114, 114, 114));
+    border-radius: 1rem;
+    padding: 1.5rem 1.25rem;
+}
+.expense-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+    background-color: transparent;
+}
+.date-div ,.menu-div{
+    display: flex;
+    align-items: center;
+}
+.date-div i{
+    color: rgb(235, 235, 235);
+}
+.menu-div i{
+    font-size: 1.3rem;
+    color: rgb(235, 235, 235);
+    background-color: transparent;
+}
+.date-div h2{
+    font-family: var(--ff-smooch);
+    font-weight: 700;
+    color: white;
+    font-size: 2rem;
+    margin-right: .5rem;
+    text-transform: uppercase;
+    letter-spacing: .05rem;
+    word-spacing: .25rem;
+}
+.expense-body{
+    
+}
+.balance-div{
+    background-color: rgb(135, 135, 135);
+    border-radius: .5rem;
+    padding: .75rem;
+}
+.balance-div div , .income-div div , .expense-div div {
+    display: flex;
+    justify-content: space-between;
+}
+.balance-amount-text-div h3 {
+    font-size: 2rem;
+    color: rgb(235, 235, 235);
+    text-transform: uppercase;
+    font-weight: 400;
+}
+.income-label-div h3 , .expense-label-div h3{
+    font-size: 1.75rem;
+    color: rgb(235, 235, 235);
+    text-transform: uppercase;
+    font-weight: 400;
+}
+.income-label-div i , .expense-label-div i{
+   font-size: 1.25rem;
+}
+.income-label-div i{
+    color: rgb(7, 102, 7);
+}
+.expense-label-div i{
+    color: rgb(122, 8, 8);
+}
+.balance-amount-text-div i{
+    font-size: 2.5rem;
+    color: white;
+}
+.balance-amount-div h3{
+    font-size: 3rem;
+    color: white;
+}
+.both-income-expense{
+    width: 100%;
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.income-div , .expense-div{
+    width: 50%;
+    border-radius: .5rem;
+    padding: .75rem;
+    background-color: rgb(135, 135, 135);
+}
+.transaction-div{
+    height: 25rem;
+    overflow-y:auto;
+    border-radius: .6rem;
+    margin-top: .75rem;
+    padding: 1rem .75rem;
+}
+.transaction-card-inner {
+    border-radius: .5rem;
+    border: 1px solid silver;
+    padding: .6rem;
+    margin-bottom: .75rem;
+}
+.expense-date{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+.expense-date div{
+    display: flex;
+}
+.expense-date div{
+    display: flex;
+    align-items: center;
+}
+.expense-date div i{
+    color: white;
+}
+.expense-date div h4{
+    font-family: var(--ff-smooch);
+    margin-left: .5rem;
+    font-weight: 400;
+    color: white;
+    font-size: 1.75rem;
+    text-transform: uppercase;
+}
+.total-body{
+    
+}
+.js-elem-dropdown{
+    cursor: pointer;
+}
+hr{
+    margin: 0rem 0rem 1rem 0rem;
+    color: silver;
+}
+
+.total-body div div{
+    margin: 1rem 0rem;
+    display:flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+.total-body div div span{
+    color: white;
+    font-size: 1.5rem;
+}
+.add-more-div{
+    display: flex;
+    justify-content: center;
+    margin-top: .75rem;
+}
+.add-more-btn{
+    height: 2rem;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+.add-more-div a i{
+    font-size: .9rem;
+    margin-right: .5rem;
+}
+.add-more-div a span{
+    font-weight: 300;
+    letter-spacing: .05rem;
+    font-size: 1.15rem;
+    font-family: var(--ff-shoulders);
+}
+.add-expense{
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+}
+.add-expense input {
+    height: 100%;
+    padding-left: .35rem;
+}
+.inp-name{
+    width: 5rem;
+}
+.inp-amount{
+    width: 5rem;
+}
+.add-expense-btn-div{
+    height: 100%;
+}
+.add-expense-btn-div button{
+    height: 100%;
+    padding: 0rem .5rem;
+    cursor: pointer;
+    transition: .35s all;
+}
+.add-expense-btn-div button:hover{
+    transform: scale(1.1)
+}
+.expense-add-btn{
+    border: none;
+    background-color: silver; 
+    font-weight: 500;
+}
+.expense-cancel-btn{
+    background-color: rgb(91, 0, 0);
+    color: white;
+    border: none;
+}
+
+.add-first-expense{
+    border: 1px solid white;
+    margin-bottom: .75rem;
+    padding: .75rem .5rem;
+    border-radius: .5rem;
+
+    display:flex; 
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.label-first-expense{
+    width: 7.5rem;
+    padding: .2rem .25rem;
+}
+.amount-first-expense{
+    width: 3rem;
+    padding: .2rem .25rem;
+}
+.todays-expense-btn{
+    padding: .2rem .5rem;
+    border: none;
+    cursor: pointer;
+}
+.todays-expense-btn:hover{
+    background-color: rgb(196, 196, 196);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hidden-elem{
+    display: none;
+}

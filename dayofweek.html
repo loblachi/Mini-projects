@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css-files/index.css" />
+</head>
+<body>
+    <div class="heading-bg">
+        <div class="heading-container">
+            <div class="heading-flex">
+                <div class="heading-flex-content">
+                    <form class="day-form">
+                        <label for="day">Choose a day:</label>
+                        <select class="opt-days" id="day" name="day">
+                            <option class="opt-days" value="">-- Select a day --</option>
+                            <option class="opt-days" value="monday">Monday</option>
+                            <option class="opt-days" value="tuesday">Tuesday</option>
+                            <option class="opt-days" value="wednesday">Wednesday</option>
+                            <option class="opt-days" value="thursday">Thursday</option>
+                            <option class="opt-days" value="friday">Friday</option>
+                            <option class="opt-days" value="saturday">Saturday</option>
+                            <option class="opt-days" value="sunday">Sunday</option>
+                        </select>
+
+                        <button class="generateBtn" type="submit">Generate Quote</button>
+                    </form>
+                    <div class="output-form">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="./js-files/quotes.js" ></script>
+</body>
+</html>

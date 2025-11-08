@@ -1,0 +1,5 @@
+This folder will consist of 3 projects : 
+- A quotes generator 
+- A Countdown Timer 
+- An Expense Tracker 
+

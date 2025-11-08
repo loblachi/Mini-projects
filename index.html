@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css-files/expense.css" > 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="expense-bg">
+        <div class="expense-container">
+            <div class="expense-flex">
+                <div class="expense-card">
+                    <div class="expense-header">
+                        <div class="date-div">
+                            <h2>January 2022</h2>
+                            <i class="fa-solid fa-angle-down"></i>
+                        </div>
+                        <div class="menu-div">
+                            <i class="fa-solid fa-ellipsis-vertical"></i>
+                        </div>
+                    </div>
+                    <div class="expense-body">
+                        <div class="wallet-div">
+                            <div class="balance-div">
+                                <div class="balance-amount-text-div">
+                                    <h3>Balance</h3>
+                                    <i class="fa-solid fa-wallet"></i>
+                                </div>
+                                <div class="balance-amount-div">
+                                    <h3>R --.--</h3>
+                                </div>
+                            </div>
+                            <div class="both-income-expense">
+                                <div class="income-div">
+                                <div class="income-label-div">
+                                    <h3>income</h3>
+                                    <i class="fa-solid fa-plus"></i>
+                                </div>
+                                <div class="balance-amount-div">
+                                    <h3>R --.--</h3>
+                                </div>
+                                </div>
+                                <div class="expense-div">
+                                    <div class="expense-label-div">
+                                        <h3>expenses</h3>
+                                        <i class="fa-solid fa-minus"></i>
+                                    </div>
+                                    <div class="balance-amount-div">
+                                        <h3 class="grand-expense-total"></h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transaction-div">
+                        <div class="add-first-expense"> <!-- collapsable -->
+                            <div>
+                                <input type="text" placeholder="Expense" class="label-first-expense"> <input type="text" placeholder="Amount" class="amount-first-expense">
+                            </div>
+
+                            <button class="todays-expense-btn">Todays Expense</button> 
+                        </div>
+                        <div class="transaction-card"> <!-- Start of the parent div  : -->
+                            
+                        </div> <!-- ending of the parent div -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="example-display-div">
+
+    </div>
+    <script type="module" src="./js-files/expense.js" ></script>
+</body>
+</html>
+
